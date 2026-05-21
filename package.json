@@ -1,0 +1,13 @@
+{
+  "name": "serenity-server",
+  "version": "1.0.0",
+  "description": "Serenity AI companion server with memory",
+  "main": "api/chat.js",
+  "scripts": {
+    "start": "node api/chat.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "^20.0.2",
+    "node-fetch": "^2.7.0"
+  }
+}
